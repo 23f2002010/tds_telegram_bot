@@ -1,0 +1,2 @@
+{"type": "incoming", "chat_id": 8751870322, "text": "What is 2+2?", "timestamp": 1785388754.2031448}
+{"type": "outgoing", "chat_id": 8751870322, "text": "{\"result\": 4, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785388762.6207585}
